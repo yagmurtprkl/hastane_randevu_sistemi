@@ -1,0 +1,5 @@
+Welcome to the Hospital Appointment System.
+We begin at the secure login screen, designed for patients, doctors, and administrators to access their personalized dashboards.
+Once logged in as an admin, you have full control to manage hospital departments and oversee doctor profiles efficiently.
+Doctors can access their dedicated dashboard to view upcoming appointments and manage their availability slots with ease.
+Finally, patients can seamlessly book appointments by selecting their preferred department and doctor, ensuring a smooth healthcare experience.

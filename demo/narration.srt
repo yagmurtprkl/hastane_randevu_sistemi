@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:05,000
+Welcome to the Hospital Appointment System, a comprehensive solution for modern healthcare management.
+
+2
+00:00:05,000 --> 00:00:15,000
+We begin at the secure login screen, which serves as the gateway for all users. Whether you are a patient, doctor, or administrator, your data is protected.
+
+3
+00:00:15,000 --> 00:00:28,000
+Once logged in as an administrator, you gain full control. The dashboard allows you to effortlessly manage departments and oversee doctor profiles efficiently.
+
+4
+00:00:28,000 --> 00:00:40,000
+For doctors, the system streamlines workflow. They can view appointments, manage availability slots, and focus more on patient care.
+
+5
+00:00:40,000 --> 00:00:52,000
+Finally, patients experience a seamless booking process. They can quickly select a department, choose a doctor, and book a slot in just a few clicks.

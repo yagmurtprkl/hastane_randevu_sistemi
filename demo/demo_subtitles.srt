@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:05,000
+Merhaba! Bugün size Hastane Randevu Yönetim Sistemini tanıtacağım.
+
+2
+00:00:05,000 --> 00:00:15,000
+Öncelikle yeni bir hasta kaydı oluşturuyorum. Adım "Demo Kullanıcı", email ve şifre bilgilerimi giriyorum.
+
+3
+00:00:15,000 --> 00:00:25,000
+Kayıt başarılı! Şimdi giriş yapıyorum ve hasta paneline yönlendiriliyorum.
+
+4
+00:00:25,000 --> 00:00:35,000
+Randevu almak için önce bir bölüm seçiyorum. Kardiyoloji bölümünü seçelim.
+
+5
+00:00:35,000 --> 00:00:45,000
+Şimdi bu bölümdeki doktorları görüyorum. Dr. Ahmet Yılmaz'ı seçiyorum.
+
+6
+00:00:45,000 --> 00:00:55,000
+Müsait randevu saatlerini görüyorum. Uygun bir saat seçip randevumu oluşturuyorum.
+
+7
+00:00:55,000 --> 00:01:05,000
+Randevum başarıyla oluşturuldu! Şimdi randevularımı görüntüleyebilirim.
+
+8
+00:01:05,000 --> 00:01:15,000
+Çıkış yapıyorum ve şimdi doktor olarak giriş yapacağım.
+
+9
+00:01:15,000 --> 00:01:25,000
+Doktor panelinde hastalarımın randevularını görüyorum. Az önce oluşturulan randevuyu onaylıyorum.
+
+10
+00:01:25,000 --> 00:01:35,000
+Randevuyu tamamlandı olarak işaretliyorum. Doktorlar randevu durumlarını kolayca yönetebilir.
+
+11
+00:01:35,000 --> 00:01:45,000
+Şimdi çıkış yapıp admin olarak giriş yapıyorum.
+
+12
+00:01:45,000 --> 00:01:55,000
+Admin panelinde yeni bir bölüm oluşturuyorum. "Dermatoloji" bölümünü ekleyelim.
+
+13
+00:01:55,000 --> 00:02:05,000
+Şimdi bu bölüm için yeni bir doktor ekliyorum.
+
+14
+00:02:05,000 --> 00:02:10,000
+Harika! Sistem tam olarak çalışıyor. Hastane randevu yönetimi artık çok kolay!
